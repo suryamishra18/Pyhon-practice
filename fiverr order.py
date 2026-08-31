@@ -49,9 +49,5 @@ def highest_order():
 amount,client=highest_order()    
 print("Highest amount:", amount, "Client name:", client)
 
-high_value_clients=[yo['clients'] for yo in orders if yo['amount']>=50]
+high_value_clients=[yo['client'] for yo in orders if yo['amount']>=50]
 print(high_value_clients)
-
-
-
-
